@@ -7,6 +7,10 @@ import path from 'node:path';
 import { env, readJSON } from './lib.mjs';
 
 const TOKEN = env('TELEGRAM_BOT_TOKEN', true), CHAT = env('TELEGRAM_CHAT_ID', true);
+if (CHAT.trim() === TOKEN.split(':')[0]) {
+  console.error('TELEGRAM_CHAT_ID is the bot\'s own id. Use YOUR id: open @userinfobot in Telegram, press Start, copy the number.');
+  process.exit(1);
+}
 const api = (m) => `https://api.telegram.org/bot${TOKEN}/${m}`;
 
 async function call(method, form) {
