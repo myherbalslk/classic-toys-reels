@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "reel-20261129-1",
+    "created_at": "2026-11-29T23:04:01.048Z",
+    "status": "waiting_approval",
+    "title": "5 Old Toys Your Grandparents Loved (You Too?)",
+    "theme": "Toys that survived over 100 years",
+    "hook": "Toys older than your grandparents",
+    "hook_voice": "These toys are older than your grandparents. Did you have one?",
+    "toys": [
+      {
+        "name": "Kaleidoscope",
+        "country": "Scotland, UK",
+        "year": "1816"
+      },
+      {
+        "name": "Matryoshka Doll",
+        "country": "Russia",
+        "year": "1890"
+      },
+      {
+        "name": "Lincoln Logs",
+        "country": "United States",
+        "year": "1916"
+      },
+      {
+        "name": "Teddy Bear",
+        "country": "United States",
+        "year": "1902"
+      },
+      {
+        "name": "Slinky",
+        "country": "United States",
+        "year": "1945"
+      }
+    ],
+    "thumbnail_text": "Still Loved Today?",
+    "learned": "No analytics exist yet, so this first reel tests a 'toys over 100 years old' angle with mixed countries.",
+    "posts": {},
+    "analytics": {}
+  }
+]
