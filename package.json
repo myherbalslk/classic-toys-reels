@@ -1,0 +1,12 @@
+{
+  "name": "classic-toys-reel-auto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tagline": "🧸 Classic Toys · Do you remember?",
+  "preset": "poppy",
+  "photoStyle": "polaroid",
+  "followText": "Follow for Part 2 ➡️",
+  "music": "music/music-box-memory.mp3",
+  "musicVol": 0.3,
+  "musicOn": true,
+  "fx": true
+}

@@ -1,0 +1,136 @@
+name: Daily reel
+
+on:
+  schedule:
+    # 03:13 UTC every day (= 08:43 in Sri Lanka / India). Change to your time: https://crontab.guru
+    - cron: '13 3 * * *'
+  workflow_dispatch:
+    inputs:
+      idea:
+        description: 'Optional idea / theme for this reel'
+        required: false
+        default: ''
+      country:
+        description: 'Empty = mixed countries, "random" = one random country, or a country name'
+        required: false
+        default: ''
+
+concurrency:
+  group: reel-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      REEL_VOICE: am_michael
+      REEL_VOICE_SPEED: '1.1'
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run id
+        run: |
+          echo "RUN_ID=reel-$(date -u +%Y%m%d)-${{ github.run_number }}" >> "$GITHUB_ENV"
+          echo "WORK=runs/reel-$(date -u +%Y%m%d)-${{ github.run_number }}" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements.txt
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0-int8
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          bash scripts/get_models.sh
+          pip install -q -r requirements.txt
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          npm install -g @anthropic-ai/claude-code
+
+      - name: Collect analytics of earlier reels
+        continue-on-error: true
+        run: node scripts/analytics.mjs
+
+      - name: Claude researches and writes today's reel
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          IDEA: ${{ github.event.inputs.idea }}
+          COUNTRY: ${{ github.event.inputs.country }}
+        run: |
+          mkdir -p "$WORK"
+          python3 - <<'EOF'
+          import os
+          p = open('prompts/daily.md', encoding='utf-8').read()
+          p = p.replace('{{WORKDIR}}', os.environ['WORK']).replace('{{IDEA}}', os.environ.get('IDEA', '')).replace('{{COUNTRY}}', os.environ.get('COUNTRY', ''))
+          open('/tmp/prompt.md', 'w', encoding='utf-8').write(p)
+          EOF
+          for attempt in 1 2; do
+            claude -p "$(cat /tmp/prompt.md)" \
+              --permission-mode acceptEdits \
+              --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "WebSearch" "WebFetch" \
+                "Bash(node scripts/images.mjs:*)" "Bash(node scripts/sheet.mjs:*)" "Bash(node scripts/choose.mjs:*)" \
+              --output-format text && node scripts/validate.mjs "$WORK" && break
+            if [ "$attempt" = 2 ]; then exit 1; fi
+            echo "Retrying once…"
+          done
+
+      - name: Voice (Kokoro)
+        run: python scripts/voice.py "$WORK"
+
+      - name: Render video + thumbnail
+        run: node scripts/render.mjs "$WORK"
+
+      - name: Captions
+        run: node scripts/caption.mjs "$WORK"
+
+      - name: Save to history + release
+        run: |
+          node scripts/record.mjs created "$WORK" "$RUN_ID"
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add data/history.json data/analytics-summary.md 2>/dev/null || true
+          git commit -m "Reel $RUN_ID created" || true
+          git pull --rebase -q && git push -q
+          cd "$WORK"
+          gh release create "$RUN_ID" reel.mp4 thumbnail.png content.json post.json credits.json \
+            --title "$(jq -r .title content.json)" --notes "$(jq -r .caption post.json)" --prerelease
+
+      - name: Send to Telegram for approval
+        run: node scripts/telegram.mjs "$WORK" "$RUN_ID"
+
+      - name: Keep files for 7 days (backup)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.RUN_ID }}
+          path: ${{ env.WORK }}
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Tell me if something failed
+        if: failure()
+        run: |
+          node scripts/telegram.mjs --text "⚠️ Daily reel failed. Details: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true

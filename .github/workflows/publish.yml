@@ -1,0 +1,86 @@
+name: Publish reel
+
+# Started by the Cloudflare Worker when you tap a Telegram button (or by hand in the Actions tab).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Reel id, e.g. reel-20261130-12'
+        required: true
+      action:
+        description: 'approve, skip or remake'
+        required: true
+        default: 'approve'
+
+concurrency:
+  group: reel-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RUN_ID: ${{ github.event.inputs.run_id }}
+      ACTION: ${{ github.event.inputs.action }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check input
+        run: |
+          [[ "$RUN_ID" =~ ^reel-[0-9]{8}-[0-9]+$ ]] || { echo "bad run id"; exit 1; }
+          [[ "$ACTION" =~ ^(approve|skip|remake)$ ]] || { echo "bad action"; exit 1; }
+
+      - name: Approve → upload to YouTube + Facebook
+        if: env.ACTION == 'approve'
+        run: |
+          mkdir -p "runs/$RUN_ID"
+          gh release download "$RUN_ID" --dir "runs/$RUN_ID" --clobber
+          node scripts/publish.mjs "runs/$RUN_ID" "$RUN_ID"
+
+      - name: Skip / new idea → record it
+        if: env.ACTION != 'approve'
+        run: node scripts/record.mjs status "$RUN_ID" "$([ "$ACTION" = skip ] && echo skipped || echo remade)"
+
+      - name: Save history
+        if: always()
+        run: |
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add data/history.json data/used-toys.json
+          git commit -m "Reel $RUN_ID: $ACTION" || true
+          git pull --rebase -q && git push -q
+
+      - name: Make a new reel
+        if: env.ACTION == 'remake'
+        run: gh workflow run daily.yml --ref "${{ github.ref_name }}"
+
+      - name: Report to Telegram
+        if: always()
+        run: |
+          if [ "$ACTION" = approve ] && [ -f "runs/$RUN_ID/publish-result.txt" ]; then
+            node scripts/telegram.mjs --text "📤 $RUN_ID posted:
+          $(cat "runs/$RUN_ID/publish-result.txt")"
+          elif [ "$ACTION" = remake ]; then
+            node scripts/telegram.mjs --text "🔁 Making a new reel with a new idea… you'll get it in about 15 minutes."
+          elif [ "$ACTION" = skip ]; then
+            node scripts/telegram.mjs --text "❌ $RUN_ID skipped. The next reel comes tomorrow."
+          else
+            node scripts/telegram.mjs --text "⚠️ Publishing $RUN_ID failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
