@@ -47,7 +47,7 @@ The daily run uses your Pro usage limits (about one short session per day).
 
 ### D. Cloudflare Worker (for the buttons)
 1. Free account at cloudflare.com. On your computer: `npm install -g wrangler` then `wrangler login`.
-2. In `worker/wrangler.toml` set `GITHUB_REPO = "yourname/classic-toys-reels"`.
+2. `worker/wrangler.toml` already points to `myherbalslk/classic-toys-reels`.
 3. Make a GitHub token: GitHub → Settings → Developer settings → **Fine-grained tokens** → Generate → only your reels repo → Permissions: **Actions: Read and write**. Copy it.
 4. In the `worker` folder:
    ```
