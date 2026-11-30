@@ -16,7 +16,7 @@ on:
         default: '20'
 
 concurrency:
-  group: reel-pipeline
+  group: reel-plan
   cancel-in-progress: false
 
 permissions:
@@ -25,7 +25,7 @@ permissions:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 120
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -61,6 +61,7 @@ jobs:
 
       - name: Claude writes the next reels
         if: steps.need.outputs.go == 'yes'
+        timeout-minutes: 30
         run: |
           BATCH=$(node scripts/queue.mjs batch-id)
           echo "BATCH=$BATCH" >> "$GITHUB_ENV"
@@ -86,16 +87,19 @@ jobs:
         if: steps.need.outputs.go == 'yes'
         run: node scripts/prepare-photos.mjs $(node scripts/queue.mjs list "$BATCH")
 
+      # capped: if Claude is slow, the automatic picks are kept and the batch is still saved
       - name: Claude checks the photos
         if: steps.need.outputs.go == 'yes'
+        timeout-minutes: 35
+        continue-on-error: true
         run: |
-          DIRS=$(node scripts/queue.mjs list "$BATCH" | sed 's/^/- /')
+          GRIDS=$(node scripts/review-grid.mjs $(node scripts/queue.mjs list "$BATCH") | sed 's/^/- /')
           EXCLUDE="$(node -e "const u=require('./data/used-toys.json').toys;console.log(u.join(', '))")"
-          export DIRS EXCLUDE
+          export GRIDS EXCLUDE
           python3 - <<'EOF'
           import os
           p = open('prompts/photos.md', encoding='utf-8').read()
-          p = p.replace('{{DIRS}}', os.environ['DIRS']).replace('{{EXCLUDE}}', os.environ['EXCLUDE'] or '(none)')
+          p = p.replace('{{GRIDS}}', os.environ['GRIDS']).replace('{{EXCLUDE}}', os.environ['EXCLUDE'] or '(none)')
           open('/tmp/photos.md', 'w', encoding='utf-8').write(p)
           EOF
           claude -p "$(cat /tmp/photos.md)" --permission-mode acceptEdits \
@@ -104,7 +108,7 @@ jobs:
             --output-format text
 
       - name: Check everything, drop broken reels, save the queue
-        if: steps.need.outputs.go == 'yes'
+        if: steps.need.outputs.go == 'yes' && !cancelled()
         run: |
           KEEP=""
           for d in $(node scripts/queue.mjs list "$BATCH"); do

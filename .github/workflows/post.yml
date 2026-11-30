@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: reel-pipeline
+  group: reel-post
   cancel-in-progress: false
 
 permissions:
@@ -47,7 +47,7 @@ jobs:
         if: steps.next.outputs.dir == ''
         run: |
           node scripts/telegram.mjs --text "📭 No reels left in the queue — planning new ones now." || true
-          gh workflow run plan.yml -f force=true
+          gh workflow run plan.yml   # no force: it only plans if the queue is still almost empty
 
       - uses: actions/setup-node@v4
         if: steps.next.outputs.dir != ''
