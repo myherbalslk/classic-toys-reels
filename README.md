@@ -14,7 +14,7 @@ Twice a day — "Post reel" (no Claude, no tokens)
   → posted to your Facebook Page → Telegram: thumbnail + link
 ```
 
-**Times (US audience):** 10:07 AM and 7:47 PM New York time (7:07 AM / 4:47 PM Los Angeles); one hour later in summer time. GitHub may start a few minutes late.
+**Times:** every 12 hours, around **5:30 AM and 5:30 PM Sri Lanka time** (≈ 7 AM and 7 PM New York in winter, 8 AM / 8 PM in summer). GitHub may start a few minutes late.
 **Cost:** $0 + your Claude Pro plan (Claude is used about once every 10 days).
 
 ## Secrets (repo → Settings → Secrets and variables → Actions)

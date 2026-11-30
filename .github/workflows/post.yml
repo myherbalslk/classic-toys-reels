@@ -1,13 +1,13 @@
 name: Post reel
 
 # Twice a day: take the next reel from the queue, make the video, post it to Facebook, tell Telegram.
-# No Claude here. Times are for a US audience (GitHub may start a few minutes late):
-#   15:07 UTC = 10:07 AM New York / 7:07 AM Los Angeles   (11:07 / 8:07 in summer time)
-#   00:47 UTC =  7:47 PM New York / 4:47 PM Los Angeles   ( 8:47 / 5:47 in summer time)
+# No Claude here. Every 12 hours, around 5:30 AM and 5:30 PM Sri Lanka time
+# (= about 7:00 AM and 7:00 PM New York in winter, 8:00 AM / 8:00 PM in summer — good US times).
+# A few minutes early on purpose: GitHub often starts scheduled runs late.
 on:
   schedule:
-    - cron: '7 15 * * *'
-    - cron: '47 0 * * *'
+    - cron: '57 11 * * *'   # 17:27 Sri Lanka
+    - cron: '57 23 * * *'   # 05:27 Sri Lanka
   workflow_dispatch:
 
 concurrency:
