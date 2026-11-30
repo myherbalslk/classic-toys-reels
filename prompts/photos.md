@@ -14,4 +14,4 @@ For each folder:
    - If none is good: change that toy's `search_query` in content.json (simpler words) and repeat once. If still nothing good, replace the toy in content.json with a different real classic toy that follows the same rules (new name, year, country_id, country, inventor, voice_script 11–14 words, search_query, fun_fact; update `hero_toy` if needed; it must not repeat any toy in these folders or this list: {{EXCLUDE}}), delete its `image_url`, and repeat the photo steps for it.
 4. Don't re-check good photos. Be quick and efficient.
 
-Do not run git and do not edit anything outside these folders. Finish with one line per folder: OK, or what you changed.
+Do not run git and do not edit anything outside these folders. Never stop to ask questions — nobody is there to answer; decide yourself. Finish with one line per folder: OK, or what you changed.

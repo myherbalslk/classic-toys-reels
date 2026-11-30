@@ -6,16 +6,18 @@ You are the content producer for the nostalgic **"Classic Toys"** Facebook Reels
 - Read `data/analytics-summary.md` (ranking of posted reels on Facebook: plays, reach, likes, comments, shares, average watch time). If it has data, decide in a few bullet points what worked (themes, hooks, eras, countries, toy types) and what did not. Use more of what worked; still test 2–3 new angles in this batch.
 - If there is no data yet, use your knowledge of what makes nostalgia reels perform in the USA.
 
-## 2. Quick research (max 4 web searches)
+## 2. Quick research (2–4 web searches — do them)
 - Toy anniversaries and nostalgia topics for the dates of the next 10 days ({{DATES}}), US holidays or seasons in that period, toys in the news. Only use what is real and verifiable.
 
 ## 3. Write {{COUNT}} reels
-For n = 01 … {{COUNT}} write `queue/pending/{{BATCH}}-<n>/content.json` (two digits: 01, 02, …). They are posted in that order, starting {{START}} — put seasonal / anniversary reels on the right days (reel 01–02 = day 1, 03–04 = day 2, …). Alternate themes so two similar reels are never back to back.
+Write them **directly as JSON with the Write tool** — you cannot run any scripts or commands, so do not create generator scripts or helper files. Write **4 files**, each a JSON **array of 5 reel objects** in posting order:
+`queue/pending/{{BATCH}}-part1.json` (reels 1–5), `-part2.json` (6–10), `-part3.json` (11–15), `-part4.json` (16–20). (If {{COUNT}} is not 20, use as many parts of 5 as needed.)
+They are posted in that order, starting {{START}} — reels 1–2 = day 1, 3–4 = day 2, … Put seasonal / anniversary reels on the right days. Alternate themes so two similar reels are never back to back.
 
 **Never use these toys** (already posted or planned) or any version/edition/copy of them: {{EXCLUDE}}
 Every toy in this batch must also be different from every other toy in this batch (5 × {{COUNT}} different toys).
 
-Each file, exactly this structure (valid JSON, exactly 5 toys):
+Each reel object, exactly this structure (exactly 5 toys):
 ```json
 {"title":"...","theme":"...","why_viral":"...","hero_toy":"...","thumbnail_text":"...","thumbnail_badge":"...","last_badge":"...",
  "hook":{"text":"...","voice_script":"..."},
@@ -37,5 +39,6 @@ Rules:
 - `learned`: one sentence — which result or idea this reel is based on.
 
 ## Rules
-- Write only inside `queue/pending/`. Do not run git. Do not touch `data/`.
+- Write only the part files inside `queue/pending/`. No other files. Do not touch `data/`.
+- Do the work yourself in this session; never stop to ask for approval or offer options — nobody is there to answer.
 - Finish with one line per reel: number, title.

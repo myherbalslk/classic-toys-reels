@@ -80,7 +80,7 @@ jobs:
           claude -p "$(cat /tmp/plan.md)" --permission-mode acceptEdits \
             --allowedTools "Read" "Write" "Edit" "Glob" "WebSearch" \
             --output-format text
-          ls queue/pending
+          node scripts/split-batch.mjs "$BATCH"
 
       - name: Find photos (automatic first pick)
         if: steps.need.outputs.go == 'yes'
