@@ -65,7 +65,12 @@ if (env('FB_PAGE_TOKEN')) { try { await facebook(); } catch (e) { errors.push(e.
 // record
 const hist = readJSON(HISTORY, []);
 let e = hist.find(x => x.id === id);
-if (!e) { e = { id, title: content.title, toys: (content.toys || []).map(t => ({ name: t.name, country: t.country, year: t.year })), analytics: {} }; hist.push(e); }
+if (!e) {
+  e = { id, created_at: new Date().toISOString(), title: content.title, theme: content.theme || '', hook: content.hook?.text || '', hook_voice: content.hook?.voice_script || '',
+    thumbnail_text: content.thumbnail_text || '', learned: content.learned || '',
+    toys: (content.toys || []).map(t => ({ name: t.name, country: t.country, year: t.year })), analytics: {} };
+  hist.push(e);
+}
 e.posts = Object.assign(e.posts || {}, results);
 if (Object.keys(results).length) { e.status = 'published'; e.published_at = new Date().toISOString(); }
 writeJSON(HISTORY, hist);
@@ -79,4 +84,4 @@ fs.writeFileSync(path.join(work, 'publish-result.txt'), [
   ...errors.map(x => `⚠️ ${x.slice(0, 300)}`),
 ].join('\n') || 'Nothing was posted (no platform secrets set).');
 console.log(fs.readFileSync(path.join(work, 'publish-result.txt'), 'utf8'));
-if (errors.length && !Object.keys(results).length) process.exit(1);
+if (!Object.keys(results).length) process.exit(1);   // nothing posted: keep the reel in the queue

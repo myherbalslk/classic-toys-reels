@@ -6,3 +6,9 @@ samples/
 data/flags/
 __pycache__/
 .wrangler/
+queue/**/cand/
+queue/**/images/
+queue/**/voice/
+queue/**/image-candidates.json
+queue/**/*.mp4
+queue/**/*.png

@@ -1,8 +1,0 @@
-name = "reel-bot"
-main = "index.js"
-compatibility_date = "2025-09-01"
-
-[vars]
-# your GitHub repository, e.g. "yourname/classic-toys-reels"
-GITHUB_REPO = "myherbalslk/classic-toys-reels"
-GITHUB_BRANCH = "main"

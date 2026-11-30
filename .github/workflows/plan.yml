@@ -1,0 +1,127 @@
+name: Plan next reels
+
+# Checks every day, but only uses Claude when the queue is almost empty (≤ 4 reels = 2 days left).
+# Then it reads the Facebook results, and Claude writes the next 20 reels (10 days × 2) with photos chosen.
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Plan now even if the queue still has reels'
+        type: boolean
+        default: false
+      count:
+        description: 'How many reels to plan'
+        default: '20'
+
+concurrency:
+  group: reel-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      COUNT: ${{ github.event.inputs.count || '20' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Is the queue almost empty?
+        id: need
+        run: |
+          left=$(node scripts/queue.mjs count)
+          echo "Reels waiting: $left"
+          if [ "$left" -le 4 ] || [ "${{ github.event.inputs.force }}" = "true" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=no" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/setup-node@v4
+        if: steps.need.outputs.go == 'yes'
+        with:
+          node-version: '22'
+
+      - name: Install tools
+        if: steps.need.outputs.go == 'yes'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npm install -g @anthropic-ai/claude-code
+
+      - name: Collect Facebook results of posted reels
+        if: steps.need.outputs.go == 'yes'
+        continue-on-error: true
+        run: node scripts/analytics.mjs
+
+      - name: Claude writes the next reels
+        if: steps.need.outputs.go == 'yes'
+        run: |
+          BATCH=$(node scripts/queue.mjs batch-id)
+          echo "BATCH=$BATCH" >> "$GITHUB_ENV"
+          EXCLUDE="$(node -e "const u=require('./data/used-toys.json').toys;console.log(u.join(', '))"), $(node scripts/queue.mjs toys)"
+          export BATCH EXCLUDE
+          python3 - <<'EOF'
+          import os, datetime as dt
+          days = (int(os.environ['COUNT']) + 1) // 2
+          start = dt.date.today() + dt.timedelta(days=1)
+          p = open('prompts/plan.md', encoding='utf-8').read()
+          for k, v in {'COUNT': os.environ['COUNT'], 'BATCH': os.environ['BATCH'], 'EXCLUDE': os.environ['EXCLUDE'].strip(', ') or '(none yet)',
+                       'START': start.strftime('%A %d %B %Y'),
+                       'DATES': f"{start:%d %B} to {start + dt.timedelta(days=days - 1):%d %B %Y}"}.items():
+              p = p.replace('{{' + k + '}}', v)
+          open('/tmp/plan.md', 'w', encoding='utf-8').write(p)
+          EOF
+          claude -p "$(cat /tmp/plan.md)" --permission-mode acceptEdits \
+            --allowedTools "Read" "Write" "Edit" "Glob" "WebSearch" \
+            --output-format text
+          ls queue/pending
+
+      - name: Find photos (automatic first pick)
+        if: steps.need.outputs.go == 'yes'
+        run: node scripts/prepare-photos.mjs $(node scripts/queue.mjs list "$BATCH")
+
+      - name: Claude checks the photos
+        if: steps.need.outputs.go == 'yes'
+        run: |
+          DIRS=$(node scripts/queue.mjs list "$BATCH" | sed 's/^/- /')
+          EXCLUDE="$(node -e "const u=require('./data/used-toys.json').toys;console.log(u.join(', '))")"
+          export DIRS EXCLUDE
+          python3 - <<'EOF'
+          import os
+          p = open('prompts/photos.md', encoding='utf-8').read()
+          p = p.replace('{{DIRS}}', os.environ['DIRS']).replace('{{EXCLUDE}}', os.environ['EXCLUDE'] or '(none)')
+          open('/tmp/photos.md', 'w', encoding='utf-8').write(p)
+          EOF
+          claude -p "$(cat /tmp/photos.md)" --permission-mode acceptEdits \
+            --allowedTools "Read" "Edit" "Glob" \
+              "Bash(node scripts/images.mjs:*)" "Bash(node scripts/sheet.mjs:*)" "Bash(node scripts/choose.mjs:*)" \
+            --output-format text
+
+      - name: Check everything, drop broken reels, save the queue
+        if: steps.need.outputs.go == 'yes'
+        run: |
+          KEEP=""
+          for d in $(node scripts/queue.mjs list "$BATCH"); do
+            if node scripts/validate.mjs $KEEP "$d" > /dev/null 2>&1; then KEEP="$KEEP $d"; else echo "removing $d:"; node scripts/validate.mjs $KEEP "$d" || true; rm -rf "$d"; fi
+          done
+          [ -n "$KEEP" ] || { echo "no usable reels"; exit 1; }
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add queue data/history.json data/analytics-summary.md
+          git commit -m "Plan $BATCH: $(node scripts/queue.mjs list "$BATCH" | wc -l) reels" || true
+          git pull --rebase -q && git push -q
+          N=$(node scripts/queue.mjs list "$BATCH" | wc -l)
+          TITLES=$(for d in $(node scripts/queue.mjs list "$BATCH"); do echo "• $(node -e "console.log(require('./$d/content.json').title)")"; done)
+          node scripts/telegram.mjs --text "🗓 Planned $N new reels (2 per day):
+          $TITLES"
+
+      - name: Tell me if something failed
+        if: failure()
+        run: |
+          node scripts/telegram.mjs --text "⚠️ Planning the next reels failed (maybe the Claude usage limit). It tries again tomorrow. Details: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true

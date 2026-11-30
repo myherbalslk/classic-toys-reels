@@ -1,5 +1,5 @@
 // Make numbered contact sheets of the photo candidates so an agent (Claude) can look and choose.
-// Usage: node scripts/sheet.mjs <workdir>          (run images.mjs --list first)
+// Usage: node scripts/sheet.mjs <workdir> [--only <toyIndex>]   (run images.mjs --list first)
 // Writes <workdir>/cand/sheet-<i>.jpg for every toy: up to 6 candidates numbered 1-6.
 // Then choose with: node scripts/choose.mjs <workdir> <toyIndex> <candidateNumber>
 import fs from 'node:fs';
@@ -27,7 +27,11 @@ async function get(url, file) {
   return false;
 }
 
+// --only <i>: make the sheet for this toy only (after `images.mjs --list --only <i>`), fresh tiles
+const onlyArg = process.argv.indexOf('--only'), only = onlyArg > 0 ? +process.argv[onlyArg + 1] : null;
 for (const toy of list) {
+  if (only !== null && toy.index !== only) continue;
+  if (only !== null) for (const f of fs.readdirSync(dir)) if (f.startsWith(`${toy.index}-`)) fs.rmSync(path.join(dir, f));
   const tiles = [];
   for (const [k, c] of toy.candidates.slice(0, 6).entries()) {
     const raw = path.join(dir, `${toy.index}-${k + 1}.src`), tile = path.join(dir, `${toy.index}-${k + 1}.jpg`);
