@@ -1,0 +1,99 @@
+{
+  "title": "Build, Draw, Squish: Creative Classics",
+  "theme": "creative toys",
+  "why_viral": "Hands-on toys evoke strong sensory memories",
+  "hero_toy": "LEGO Bricks",
+  "thumbnail_text": "Creative Classics",
+  "thumbnail_badge": "",
+  "last_badge": "Since 1958",
+  "hook": {
+    "text": "Build. Draw. Squish. Which one?",
+    "voice_script": "Build it, draw it, squish it. Which one?"
+  },
+  "toys": [
+    {
+      "name": "Colorforms",
+      "year": "1951",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Harry Kislevitz",
+      "voice_script": "Colorforms stuck onto black boards in America in 1951. Peel, press, play.",
+      "search_query": "Colorforms",
+      "fun_fact": "Made of vinyl shapes.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Continental_Can_Company%2C_store_display_for_Fundo_colorforms_%284990238395%29.jpg",
+      "image_license": "No restrictions",
+      "image_author": "The Library of Virginia from USA",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Continental_Can_Company,_store_display_for_Fundo_colorforms_(4990238395).jpg"
+    },
+    {
+      "name": "Spirograph",
+      "year": "1965",
+      "country_id": "gb",
+      "country": "United Kingdom",
+      "inventor": "Denys Fisher",
+      "voice_script": "Spirograph drew swirls in England in 1965. Pen in the hole, round it goes.",
+      "search_query": "Spirograph",
+      "fun_fact": "Invented by engineer Denys Fisher.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Spirograph_Salesman_in_Kochi.jpg/1280px-Spirograph_Salesman_in_Kochi.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Jay.Jarosz",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Spirograph_Salesman_in_Kochi.jpg"
+    },
+    {
+      "name": "Lite-Brite",
+      "year": "1967",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Hasbro",
+      "voice_script": "Lite-Brite lit up in America in 1967. Tiny pegs made glowing art.",
+      "search_query": "Lite-Brite",
+      "fun_fact": "It was made by Hasbro.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Hello_on_a_Lite-Brite.jpg/1280px-Hello_on_a_Lite-Brite.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "thomas ambridge",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hello_on_a_Lite-Brite.jpg"
+    },
+    {
+      "name": "Play-Doh",
+      "year": "1956",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Joseph McVicker",
+      "voice_script": "Play-Doh was sold as a toy in America in 1956. Remember that smell?",
+      "search_query": "Play-Doh",
+      "fun_fact": "It began as wallpaper cleaner.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Orange_Play-Doh_%282025%29.jpg",
+      "image_license": "CC BY 4.0",
+      "image_author": "OliviaRigby",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Orange_Play-Doh_(2025).jpg"
+    },
+    {
+      "name": "LEGO Bricks",
+      "year": "1958",
+      "country_id": "dk",
+      "country": "Denmark",
+      "inventor": "Godtfred Kirk Christiansen",
+      "voice_script": "The modern LEGO brick was patented in Denmark in 1958. Stepping on one hurts!",
+      "search_query": "LEGO bricks",
+      "fun_fact": "Bricks from 1958 still fit today's bricks.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Pile_of_light_gray_LEGO_bricks_at_a_LEGO_store.jpg/1280px-Pile_of_light_gray_LEGO_bricks_at_a_LEGO_store.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Grendelkhan",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Pile_of_light_gray_LEGO_bricks_at_a_LEGO_store.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which was your favorite? 🧱",
+    "voice_script": "Which creative toy did you play with for hours?"
+  },
+  "caption": "Did you build, draw, or squish? Tell us!",
+  "hashtags": [
+    "#lego",
+    "#playdoh",
+    "#creativeplay",
+    "#nostalgia",
+    "#classictoys"
+  ],
+  "pinned_comment": "What was the best thing you ever built as a kid?",
+  "learned": "Sensory toys create strong memory triggers."
+}

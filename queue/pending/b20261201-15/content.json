@@ -1,0 +1,99 @@
+{
+  "title": "Outdoor Toys That Ruled Every Backyard",
+  "theme": "backyard toys",
+  "why_viral": "Summer-memory nostalgia works in any season",
+  "hero_toy": "Hula Hoop",
+  "thumbnail_text": "Backyard Legends",
+  "thumbnail_badge": "",
+  "last_badge": "1958 Craze",
+  "hook": {
+    "text": "Backyard legends of your childhood",
+    "voice_script": "Outside until the streetlights came on. Remember these?"
+  },
+  "toys": [
+    {
+      "name": "Frisbee",
+      "year": "1957",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Fred Morrison",
+      "voice_script": "Wham-O began making Frisbees in America in 1957. Fly it over the fence!",
+      "search_query": "Frisbee",
+      "fun_fact": "Inspired by pie tins.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Frisbee-waffle-bottom.jpg/1280px-Frisbee-waffle-bottom.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "unknown",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Frisbee-waffle-bottom.jpg"
+    },
+    {
+      "name": "Slip 'N Slide",
+      "year": "1961",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Robert Carrier",
+      "voice_script": "Slip 'N Slide made lawns wet in America in 1961. Run and dive!",
+      "search_query": "Slip 'N Slide",
+      "fun_fact": "Wham-O sold it.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Raquette_Lake_Camps_-_Slip_%27N_Slide_%28IT6A3102%29.jpg/1280px-Raquette_Lake_Camps_-_Slip_%27N_Slide_%28IT6A3102%29.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "Justin Strohm",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Raquette_Lake_Camps_-_Slip_%27N_Slide_(IT6A3102).jpg"
+    },
+    {
+      "name": "Big Wheel",
+      "year": "1969",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Marx",
+      "voice_script": "The Big Wheel rolled onto American driveways in 1969. Low and loud.",
+      "search_query": "Big Wheel tricycle",
+      "fun_fact": "Made by Marx Toys.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/BIG_Wheel_%283327257572%29.jpg/1280px-BIG_Wheel_%283327257572%29.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "John Morgan from Walnut Creek, CA, USA",
+      "image_page": "https://commons.wikimedia.org/wiki/File:BIG_Wheel_(3327257572).jpg"
+    },
+    {
+      "name": "Hacky Sack",
+      "year": "1972",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "John Stalberger",
+      "voice_script": "The Hacky Sack was invented in Oregon, America, in 1972. Kick it, don't drop it.",
+      "search_query": "Hacky Sack footbag",
+      "fun_fact": "Invented by John Stalberger and Mike Marshall.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Hacky_Sack.jpg/1280px-Hacky_Sack.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Donrules",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hacky_Sack.jpg"
+    },
+    {
+      "name": "Hula Hoop",
+      "year": "1958",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Wham-O",
+      "voice_script": "The Hula Hoop spun in America in 1958. Twenty million sold in months.",
+      "search_query": "Hula Hoop",
+      "fun_fact": "Wham-O sold millions in the first months.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Woman_with_hula_hoop_in_a_garden_house.jpg/1280px-Woman_with_hula_hoop_in_a_garden_house.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Fora do Eixo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Woman_with_hula_hoop_in_a_garden_house.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Your backyard toy? 🌳",
+    "voice_script": "Which one did you play with until dark?"
+  },
+  "caption": "Home when the streetlights came on. Who else?",
+  "hashtags": [
+    "#backyard",
+    "#hulahoop",
+    "#frisbee",
+    "#childhoodmemories",
+    "#classictoys"
+  ],
+  "pinned_comment": "What was your neighborhood's favorite game?",
+  "learned": "Outdoor nostalgia broadens the batch."
+}

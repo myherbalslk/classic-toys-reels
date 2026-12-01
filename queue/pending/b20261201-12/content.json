@@ -1,0 +1,99 @@
+{
+  "title": "60s and 70s Toys Grandma Still Remembers",
+  "theme": "60s-70s classics",
+  "why_viral": "Older audience shares and comments",
+  "hero_toy": "Easy-Bake Oven",
+  "thumbnail_text": "60s 70s Classics",
+  "thumbnail_badge": "",
+  "last_badge": "Light Bulb Baking",
+  "hook": {
+    "text": "Boomers remember these toys",
+    "voice_script": "If you grew up in the 60s, you remember these."
+  },
+  "toys": [
+    {
+      "name": "Rock 'Em Sock 'Em Robots",
+      "year": "1964",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Marx",
+      "voice_script": "Rock 'Em Sock 'Em Robots fought in America in 1964. Knock his block off!",
+      "search_query": "Rock 'Em Sock 'Em Robots",
+      "fun_fact": "Made by Marx Toys.",
+      "image_url": "https://live.staticflickr.com/2867/34007780415_3f1aa97754_b.jpg",
+      "image_license": "CC0 1.0",
+      "image_author": "cogdogblog",
+      "image_page": "https://www.flickr.com/photos/37996646802@N01/34007780415"
+    },
+    {
+      "name": "Nerf Ball",
+      "year": "1970",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Reyn Guyer",
+      "voice_script": "The Nerf ball bounced indoors in America in 1970. Mom said OK for once.",
+      "search_query": "Nerf ball",
+      "fun_fact": "Invented by Reyn Guyer.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Inuit_ball_from_Kangirsuk%2C_made_of_caribou_sinew%2C_caribou_skin%2C_and_ringed_seal_skin.jpg/1280px-Inuit_ball_from_Kangirsuk%2C_made_of_caribou_sinew%2C_caribou_skin%2C_and_ringed_seal_skin.jpg",
+      "image_license": "CC0",
+      "image_author": "Wilfredor",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Inuit_ball_from_Kangirsuk,_made_of_caribou_sinew,_caribou_skin,_and_ringed_seal_skin.jpg"
+    },
+    {
+      "name": "Weebles",
+      "year": "1971",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Hasbro",
+      "voice_script": "Weebles wobble but do not fall down. They started in America in 1971.",
+      "search_query": "Weebles",
+      "fun_fact": "The slogan was famous.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Conservation_piece_Little_Haven_beach%2C_weebles.jpg/1280px-Conservation_piece_Little_Haven_beach%2C_weebles.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Thefly2008",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Conservation_piece_Little_Haven_beach,_weebles.jpg"
+    },
+    {
+      "name": "Sit 'n Spin",
+      "year": "1976",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Playskool",
+      "voice_script": "Sit 'n Spin was made in America in 1976. Round and round we went!",
+      "search_query": "Sit 'n Spin",
+      "fun_fact": "Kids powered it themselves.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Snow_on_the_Sit_%27n_Spin_%285454044112%29.jpg/1280px-Snow_on_the_Sit_%27n_Spin_%285454044112%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "oddharmonic from Evergreen, Colorado, United States",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Snow_on_the_Sit_%27n_Spin_(5454044112).jpg"
+    },
+    {
+      "name": "Easy-Bake Oven",
+      "year": "1963",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Kenner",
+      "voice_script": "The Easy-Bake Oven was made in America in 1963. A light bulb baked tiny cakes.",
+      "search_query": "Easy-Bake Oven",
+      "fun_fact": "Early models used light bulbs for heat.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/1970%27s_easy_bake_oven_2013-09-17_19-40.jpg/1280px-1970%27s_easy_bake_oven_2013-09-17_19-40.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "User:Rdmsf",
+      "image_page": "https://commons.wikimedia.org/wiki/File:1970%27s_easy_bake_oven_2013-09-17_19-40.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which one did you have? 🍰",
+    "voice_script": "Which of these did you have growing up? Tell us!"
+  },
+  "caption": "Tag someone who baked tiny cakes in this oven!",
+  "hashtags": [
+    "#60skids",
+    "#70skids",
+    "#easybakeoven",
+    "#vintagetoys",
+    "#classictoys"
+  ],
+  "pinned_comment": "What did you bake first?",
+  "learned": "Older-audience nostalgia; new angle for the batch."
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Weird Pets From the Back of Comic Books",
+  "theme": "novelty fads",
+  "why_viral": "Quirky and surprising",
+  "hero_toy": "Mr. Potato Head",
+  "thumbnail_text": "Weird Pet Toys",
+  "thumbnail_badge": "",
+  "last_badge": "TV First",
+  "hook": {
+    "text": "Weirdest pets ever sold",
+    "voice_script": "These weird pets were sold to American kids."
+  },
+  "toys": [
+    {
+      "name": "Ant Farm",
+      "year": "1956",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Milton Levine",
+      "voice_script": "The Ant Farm was invented in America in 1956. A tiny town of ants.",
+      "search_query": "Uncle Milton Ant Farm",
+      "fun_fact": "Invented by Milton Levine.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Our_mouldy_National_Geographic_ant_farm_%28497242135%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Wesley Fryer from Oklahoma City, Oklahoma, USA",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Our_mouldy_National_Geographic_ant_farm_(497242135).jpg"
+    },
+    {
+      "name": "Sea-Monkeys",
+      "year": "1957",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Harold von Braunhut",
+      "voice_script": "Sea-Monkeys were sold in America in 1957. Just add water!",
+      "search_query": "Sea-Monkeys",
+      "fun_fact": "They are brine shrimp.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/SeaMonkiesInAquarium.JPG/1280px-SeaMonkiesInAquarium.JPG",
+      "image_license": "Public domain",
+      "image_author": "ML5 at English Wikipedia",
+      "image_page": "https://commons.wikimedia.org/wiki/File:SeaMonkiesInAquarium.JPG"
+    },
+    {
+      "name": "Pet Rock",
+      "year": "1975",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Gary Dahl",
+      "voice_script": "The Pet Rock was a fad in America in 1975. No feeding needed.",
+      "search_query": "Pet Rock",
+      "fun_fact": "It made Gary Dahl a millionaire.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Pet_Rock-2003.jpg/1280px-Pet_Rock-2003.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "carol",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Pet_Rock-2003.jpg"
+    },
+    {
+      "name": "Chia Pet",
+      "year": "1977",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Joe Pedott",
+      "voice_script": "The Chia Pet sprouted in America in 1977. Ch-ch-ch-chia!",
+      "search_query": "Chia Pet",
+      "fun_fact": "A famous holiday gift.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Alligator_Chia_Pet.jpg/1280px-Alligator_Chia_Pet.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "Jeremy Noble",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Alligator_Chia_Pet.jpg"
+    },
+    {
+      "name": "Mr. Potato Head",
+      "year": "1952",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "George Lerner",
+      "voice_script": "Mr. Potato Head was invented in America in 1952. First toy advertised on TV.",
+      "search_query": "Mr. Potato Head",
+      "fun_fact": "Early kits used a real potato.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Mr_Potato_Head_at_Hasbro_Pawtucket_headquarters.jpg/1280px-Mr_Potato_Head_at_Hasbro_Pawtucket_headquarters.jpg",
+      "image_license": "CC BY 4.0",
+      "image_author": "Kenneth C. Zirkel",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mr_Potato_Head_at_Hasbro_Pawtucket_headquarters.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which did you own? 🥔",
+    "voice_script": "Which one of these pets did you have? Tell us!"
+  },
+  "caption": "Did you ever try a Sea-Monkey?",
+  "hashtags": [
+    "#petrock",
+    "#chiapet",
+    "#seamonkeys",
+    "#weirdtoys",
+    "#classictoys"
+  ],
+  "pinned_comment": "Which fad toy was the biggest letdown?",
+  "learned": "Surprise angle for variety."
+}

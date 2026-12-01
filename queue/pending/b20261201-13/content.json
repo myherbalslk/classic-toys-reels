@@ -1,0 +1,99 @@
+{
+  "title": "Brain Teasers and Fortune Tellers From Your Youth",
+  "theme": "brain teasers",
+  "why_viral": "Interactive memories; Rubik's Cube has universal recognition",
+  "hero_toy": "Rubik's Cube",
+  "thumbnail_text": "Brain Toys",
+  "thumbnail_badge": "",
+  "last_badge": "Solved It?",
+  "hook": {
+    "text": "Could you solve it back then?",
+    "voice_script": "Could you solve these puzzles as a kid?"
+  },
+  "toys": [
+    {
+      "name": "Magic 8 Ball",
+      "year": "1950",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Albert Carter",
+      "voice_script": "The Magic 8 Ball was made in America in 1950. Ask, shake, and believe.",
+      "search_query": "Magic 8 Ball",
+      "fun_fact": "Its answers float in blue liquid.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Magic_8_Ball_-_Instrument_Of_Evil%3F_%282426454804%29.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "greeblie from US",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Magic_8_Ball_-_Instrument_Of_Evil%3F_(2426454804).jpg"
+    },
+    {
+      "name": "Silly Putty",
+      "year": "1943",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "General Electric",
+      "voice_script": "Silly Putty was found in America in 1943. It bounced, stretched, and copied comics.",
+      "search_query": "Silly Putty",
+      "fun_fact": "Discovered while researching rubber.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Silly_putty_dripping.jpg/1280px-Silly_putty_dripping.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Glitch010101",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Silly_putty_dripping.jpg"
+    },
+    {
+      "name": "Mad Libs",
+      "year": "1958",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Roger Price",
+      "voice_script": "Mad Libs started in America in 1958. Give me a noun, quickly!",
+      "search_query": "Mad Libs",
+      "fun_fact": "Invented by Roger Price and Leonard Stern.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Brandon_T._Snider_holding_three_of_his_Mad_Libs.jpg/1280px-Brandon_T._Snider_holding_three_of_his_Mad_Libs.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Brandontsnider",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Brandon_T._Snider_holding_three_of_his_Mad_Libs.jpg"
+    },
+    {
+      "name": "Stretch Armstrong",
+      "year": "1976",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Kenner",
+      "voice_script": "Stretch Armstrong was made in America in 1976. Pull him as far as possible.",
+      "search_query": "Stretch Armstrong",
+      "fun_fact": "Filled with gel.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Stretch_Armstrong_toy.jpg",
+      "image_license": "Public domain",
+      "image_author": "Alex Beattie on Flickr",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Stretch_Armstrong_toy.jpg"
+    },
+    {
+      "name": "Rubik's Cube",
+      "year": "1974",
+      "country_id": "hu",
+      "country": "Hungary",
+      "inventor": "Ernő Rubik",
+      "voice_script": "Rubik's Cube was invented in Hungary in 1974. Nobody forgets peeling the stickers.",
+      "search_query": "Rubik's Cube",
+      "fun_fact": "It became a worldwide hit in 1980.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Rubiks_cube_by_keqs.jpg/1280px-Rubiks_cube_by_keqs.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Lars Karlsson (Keqs)",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_by_keqs.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Did you solve it? 🧩",
+    "voice_script": "Did you ever solve a Rubik's Cube? Or peel the stickers?"
+  },
+  "caption": "Be honest: did you peel the stickers?",
+  "hashtags": [
+    "#rubikscube",
+    "#magic8ball",
+    "#80s",
+    "#puzzles",
+    "#classictoys"
+  ],
+  "pinned_comment": "How long did your Rubik's Cube take?",
+  "learned": "Interactive confession prompts boost comments."
+}

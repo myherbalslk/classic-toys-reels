@@ -1,0 +1,99 @@
+{
+  "title": "Classic Dolls Every American Girl Knew",
+  "theme": "classic dolls",
+  "why_viral": "Dolls drive strong comment and tag-a-sister engagement",
+  "hero_toy": "Barbie",
+  "thumbnail_text": "Classic Dolls",
+  "thumbnail_badge": "",
+  "last_badge": "Icon",
+  "hook": {
+    "text": "Which doll was yours?",
+    "voice_script": "Every girl had at least one of these dolls."
+  },
+  "toys": [
+    {
+      "name": "Chatty Cathy",
+      "year": "1960",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Mattel",
+      "voice_script": "Chatty Cathy spoke in America in 1960. Pull her string and she talked.",
+      "search_query": "Chatty Cathy doll",
+      "fun_fact": "She could say about eleven phrases.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chatty_cathys_-_DC_Gay_Pride_Parade_2012_%287171189045%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Tim Evanson from Washington, D.C., United States of America",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Chatty_cathys_-_DC_Gay_Pride_Parade_2012_(7171189045).jpg"
+    },
+    {
+      "name": "Baby Alive",
+      "year": "1973",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Kenner",
+      "voice_script": "Baby Alive ate and needed changing in America in 1973. Real mommy practice!",
+      "search_query": "Baby Alive doll",
+      "fun_fact": "She came from Kenner.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Baby_Alive_colgada_de_la_espalda.JPG/1280px-Baby_Alive_colgada_de_la_espalda.JPG",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "EmyPheebs",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Baby_Alive_colgada_de_la_espalda.JPG"
+    },
+    {
+      "name": "Strawberry Shortcake",
+      "year": "1979",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "American Greetings",
+      "voice_script": "Strawberry Shortcake smelled sweet in America in 1979. Berry scent still brings it back.",
+      "search_query": "Strawberry Shortcake Kenner toy",
+      "fun_fact": "The dolls were scented.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Slice_of_strawberry_shortcake.jpg/1280px-Slice_of_strawberry_shortcake.jpg",
+      "image_license": "CC BY 4.0",
+      "image_author": "Hannah Clover",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Slice_of_strawberry_shortcake.jpg"
+    },
+    {
+      "name": "My Little Pony",
+      "year": "1981",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Hasbro",
+      "voice_script": "My Little Pony galloped into America in 1981. Brush that rainbow hair!",
+      "search_query": "My Little Pony 1980s",
+      "fun_fact": "Designed by Bonnie Zacherle.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Etna_Comics_2013_Cosplay_of_My_Little_Pony_Friendship_Is_Magic.jpg/1280px-Etna_Comics_2013_Cosplay_of_My_Little_Pony_Friendship_Is_Magic.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "0 Noctis 0",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Etna_Comics_2013_Cosplay_of_My_Little_Pony_Friendship_Is_Magic.jpg"
+    },
+    {
+      "name": "Barbie",
+      "year": "1959",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Ruth Handler",
+      "voice_script": "Barbie debuted in New York, America, in 1959. She has had hundreds of careers.",
+      "search_query": "Barbie doll Mattel",
+      "fun_fact": "Named after Ruth Handler's daughter Barbara.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Barbie_Doll_Display_at_Barbie_Expo_Les_Cours_Mont-Royal.jpg/1280px-Barbie_Doll_Display_at_Barbie_Expo_Les_Cours_Mont-Royal.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Librarygurl",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Barbie_Doll_Display_at_Barbie_Expo_Les_Cours_Mont-Royal.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which doll was yours? 🎀",
+    "voice_script": "Which of these dolls did you play with most? Tell us!"
+  },
+  "caption": "Tag the friend who shared dolls with you!",
+  "hashtags": [
+    "#barbie",
+    "#dolls",
+    "#girlhoodnostalgia",
+    "#vintagetoys",
+    "#classictoys"
+  ],
+  "pinned_comment": "What was your favorite doll's name?",
+  "learned": "Dolls and tag-a-friend content typically drives shares."
+}

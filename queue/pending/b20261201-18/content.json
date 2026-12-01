@@ -1,0 +1,99 @@
+{
+  "title": "Toys Made Overseas That Americans Loved",
+  "theme": "imports from abroad",
+  "why_viral": "Surprise that favorites were not American",
+  "hero_toy": "Hello Kitty",
+  "thumbnail_text": "Not Made In USA",
+  "thumbnail_badge": "",
+  "last_badge": "Since 1974",
+  "hook": {
+    "text": "Not American? You'd never guess",
+    "voice_script": "You thought these were American. They were not!"
+  },
+  "toys": [
+    {
+      "name": "Meccano",
+      "year": "1898",
+      "country_id": "gb",
+      "country": "United Kingdom",
+      "inventor": "Frank Hornby",
+      "voice_script": "Meccano was invented in Liverpool, England, in 1898. Metal strips, nuts, and bolts.",
+      "search_query": "Meccano",
+      "fun_fact": "Over a century old.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20030514_160101-Meccano_set-rt1.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Lady alys",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20030514_160101-Meccano_set-rt1.jpg"
+    },
+    {
+      "name": "Corgi Toys",
+      "year": "1956",
+      "country_id": "gb",
+      "country": "United Kingdom",
+      "inventor": "Mettoy",
+      "voice_script": "Corgi toy cars came from Wales in 1956. They were the first with windows.",
+      "search_query": "Corgi Toys die-cast",
+      "fun_fact": "They had window glazing.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Corgi_toys_Dodge_livestock_transporter.jpg/1280px-Corgi_toys_Dodge_livestock_transporter.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Spielvogel For a gallery of some more of my uploaded pictures you may see: here.",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Corgi_toys_Dodge_livestock_transporter.jpg"
+    },
+    {
+      "name": "Playmobil",
+      "year": "1974",
+      "country_id": "de",
+      "country": "Germany",
+      "inventor": "Hans Beck",
+      "voice_script": "Playmobil figures were designed in Germany in 1974. Tiny hands, big adventures.",
+      "search_query": "Playmobil",
+      "fun_fact": "Designed by Hans Beck.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Playmobil-Flamingos.jpg/1280px-Playmobil-Flamingos.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Chrischerf",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Playmobil-Flamingos.jpg"
+    },
+    {
+      "name": "Sylvanian Families",
+      "year": "1985",
+      "country_id": "jp",
+      "country": "Japan",
+      "inventor": "Epoch",
+      "voice_script": "Sylvanian Families began in Japan in 1985. Tiny animal families with tiny houses.",
+      "search_query": "Sylvanian Families",
+      "fun_fact": "Made by Epoch.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Shop_Window_of_Sylvanian_Families_Store%2C_London.jpg/1280px-Shop_Window_of_Sylvanian_Families_Store%2C_London.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Saima from Flickr Original uploader was Dancingwombatsrule at en.wikipedia",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Shop_Window_of_Sylvanian_Families_Store,_London.jpg"
+    },
+    {
+      "name": "Hello Kitty",
+      "year": "1974",
+      "country_id": "jp",
+      "country": "Japan",
+      "inventor": "Yuko Shimizu",
+      "voice_script": "Hello Kitty was created in Japan in 1974. She became a worldwide icon.",
+      "search_query": "Hello Kitty Sanrio",
+      "fun_fact": "Designed for Sanrio.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Hello_Kitty_in_Sanrio_Puroland.jpg/1280px-Hello_Kitty_in_Sanrio_Puroland.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Matryokeshi",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hello_Kitty_in_Sanrio_Puroland.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which one did you love? 🌍",
+    "voice_script": "Which of these imported toys did you have? Tell us!"
+  },
+  "caption": "Did you know these toys came from overseas?",
+  "hashtags": [
+    "#hellokitty",
+    "#playmobil",
+    "#importedtoys",
+    "#nostalgia",
+    "#classictoys"
+  ],
+  "pinned_comment": "Which one surprised you most?",
+  "learned": "Surprise factor of foreign origin."
+}

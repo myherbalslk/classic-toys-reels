@@ -1,0 +1,99 @@
+{
+  "title": "Electronic Games Before Smartphones",
+  "theme": "retro electronic games",
+  "why_viral": "Gen X and Millennial gamer nostalgia",
+  "hero_toy": "Atari 2600",
+  "thumbnail_text": "Before Smartphones",
+  "thumbnail_badge": "",
+  "last_badge": "Joystick Era",
+  "hook": {
+    "text": "Before phones, we had these",
+    "voice_script": "Before smartphones, these gadgets were our games."
+  },
+  "toys": [
+    {
+      "name": "Mattel Auto Race",
+      "year": "1976",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Mattel",
+      "voice_script": "Mattel Auto Race beeped in America in 1976. Red dots racing, pure magic.",
+      "search_query": "Mattel Auto Race handheld",
+      "fun_fact": "One of the first handheld electronic games.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Mattel_Electronics_Auto_Race%2C_No._9879%2C_Red_LED%2C_Made_In_Hong_Kong%2C_Copyright_1976_%28LED_Handheld_Electronic_Game%29.jpg/1280px-Mattel_Electronics_Auto_Race%2C_No._9879%2C_Red_LED%2C_Made_In_Hong_Kong%2C_Copyright_1976_%28LED_Handheld_Electronic_Game%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Flickr: Joe Haupt from St. Paul, Minnesota",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mattel_Electronics_Auto_Race,_No._9879,_Red_LED,_Made_In_Hong_Kong,_Copyright_1976_(LED_Handheld_Electronic_Game).jpg"
+    },
+    {
+      "name": "Merlin",
+      "year": "1978",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Parker Brothers",
+      "voice_script": "Merlin beeped in America in 1978. A tiny wizard in your pocket.",
+      "search_query": "Merlin electronic game Parker Brothers",
+      "fun_fact": "It had several built-in games.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Merlin_Electronic_Wizard_by_Parker_Brothers%2C_Made_in_USA%2C_Copyright_1978_%28Handheld_Electronic_Game%29.jpg/1280px-Merlin_Electronic_Wizard_by_Parker_Brothers%2C_Made_in_USA%2C_Copyright_1978_%28Handheld_Electronic_Game%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Joe Haupt from USA",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Merlin_Electronic_Wizard_by_Parker_Brothers,_Made_in_USA,_Copyright_1978_(Handheld_Electronic_Game).jpg"
+    },
+    {
+      "name": "Intellivision",
+      "year": "1979",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Mattel",
+      "voice_script": "Intellivision came from Mattel in America in 1979. Remember those controller overlays?",
+      "search_query": "Intellivision",
+      "fun_fact": "Its controller had a disc and keypad.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Intellivision_box.jpg/1280px-Intellivision_box.jpg",
+      "image_license": "CC0",
+      "image_author": "Prolete",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Intellivision_box.jpg"
+    },
+    {
+      "name": "Game & Watch",
+      "year": "1980",
+      "country_id": "jp",
+      "country": "Japan",
+      "inventor": "Gunpei Yokoi",
+      "voice_script": "Game and Watch started in Japan in 1980. Simple games, endless fun.",
+      "search_query": "Game & Watch Nintendo",
+      "fun_fact": "Created by Gunpei Yokoi at Nintendo.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Game%26watch-donkey-kong-2.jpg/1280px-Game%26watch-donkey-kong-2.jpg",
+      "image_license": "Public domain",
+      "image_author": "Evan-Amos",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Game%26watch-donkey-kong-2.jpg"
+    },
+    {
+      "name": "Atari 2600",
+      "year": "1977",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Atari",
+      "voice_script": "The Atari 2600 arrived in America in 1977. Wood panels and joysticks forever.",
+      "search_query": "Atari 2600",
+      "fun_fact": "Its first model had wood-grain trim.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Atari-2600-Jr-Console-01.jpg/1280px-Atari-2600-Jr-Console-01.jpg",
+      "image_license": "Public domain",
+      "image_author": "Evan-Amos",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Atari-2600-Jr-Console-01.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which one did you play? 🕹️",
+    "voice_script": "Which of these did you play first? Tell us below!"
+  },
+  "caption": "Which gadget ate up your afternoons?",
+  "hashtags": [
+    "#retrogaming",
+    "#atari",
+    "#80skids",
+    "#gamingnostalgia",
+    "#classictoys"
+  ],
+  "pinned_comment": "What was your first video game system?",
+  "learned": "Gaming nostalgia has broad cross-generation reach."
+}

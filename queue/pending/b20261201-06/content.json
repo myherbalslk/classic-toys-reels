@@ -1,0 +1,99 @@
+{
+  "title": "Toys Over 100 Years Old You Can Still Buy",
+  "theme": "toys over 100 years old",
+  "why_viral": "Surprise factor: grandparents' toys still exist",
+  "hero_toy": "Radio Flyer",
+  "thumbnail_text": "Over 100 Years Old",
+  "thumbnail_badge": "100+ Years",
+  "last_badge": "Since 1917",
+  "hook": {
+    "text": "Over 100 years old. Still sold.",
+    "voice_script": "These toys are over one hundred years old!"
+  },
+  "toys": [
+    {
+      "name": "Erector Set",
+      "year": "1913",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "A. C. Gilbert",
+      "voice_script": "The Erector Set was invented in America in 1913. Build it with real bolts.",
+      "search_query": "Erector Set Gilbert",
+      "fun_fact": "Created by Olympic champion A. C. Gilbert.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Erector_Set_Ad_1922.JPG/1280px-Erector_Set_Ad_1922.JPG",
+      "image_license": "Public domain",
+      "image_author": "Unknown authorUnknown author",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Erector_Set_Ad_1922.JPG"
+    },
+    {
+      "name": "Tinkertoy",
+      "year": "1914",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Charles Pajeau",
+      "voice_script": "Tinkertoy sticks and spools appeared in America in 1914. Endless things to build.",
+      "search_query": "Tinkertoy",
+      "fun_fact": "Inspired by children playing with sticks and spools.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tinkertoys_in_Laos.jpg/1280px-Tinkertoys_in_Laos.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Blue Plover",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Tinkertoys_in_Laos.jpg"
+    },
+    {
+      "name": "Raggedy Ann",
+      "year": "1915",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Johnny Gruelle",
+      "voice_script": "Raggedy Ann was created in America in 1915. A soft friend for generations.",
+      "search_query": "Raggedy Ann doll",
+      "fun_fact": "Johnny Gruelle patented the doll in 1915.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Raggedy_Ann_and_the_Washing_illustration_006.png/1280px-Raggedy_Ann_and_the_Washing_illustration_006.png",
+      "image_license": "Public domain",
+      "image_author": "Johnny Gruelle, author and illustrator",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Raggedy_Ann_and_the_Washing_illustration_006.png"
+    },
+    {
+      "name": "Lincoln Logs",
+      "year": "1916",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "John Lloyd Wright",
+      "voice_script": "Lincoln Logs were invented in America in 1916. Little cabins, big memories.",
+      "search_query": "Lincoln Logs",
+      "fun_fact": "Invented by the son of architect Frank Lloyd Wright.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Lincoln_logs_Lao-style.jpg/1280px-Lincoln_logs_Lao-style.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Blue Plover",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Lincoln_logs_Lao-style.jpg"
+    },
+    {
+      "name": "Radio Flyer",
+      "year": "1917",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Antonio Pasin",
+      "voice_script": "The Radio Flyer wagon rolled out in Chicago, America, in 1917. Hop in!",
+      "search_query": "Radio Flyer wagon",
+      "fun_fact": "Made by an Italian immigrant, Antonio Pasin.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Radio_flyer_wagon_and_female_toddler_in_Lakewood%2C_California_-_1950s.jpg/1280px-Radio_flyer_wagon_and_female_toddler_in_Lakewood%2C_California_-_1950s.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Terp00",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Radio_flyer_wagon_and_female_toddler_in_Lakewood,_California_-_1950s.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Did you have one? 🛷",
+    "voice_script": "Which of these did you or your grandparents play with?"
+  },
+  "caption": "These toys are older than most grandparents! Which did you have?",
+  "hashtags": [
+    "#vintagetoys",
+    "#100yearsold",
+    "#grandparents",
+    "#nostalgia",
+    "#classictoys"
+  ],
+  "pinned_comment": "Which toy did you pass on to your kids?",
+  "learned": "Surprise age angle; no data yet."
+}

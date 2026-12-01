@@ -1,0 +1,99 @@
+{
+  "title": "2026 Toy Hall of Fame: Toys You Grew Up With",
+  "theme": "Toy Hall of Fame 2026",
+  "why_viral": "Real news hook (Care Bears inducted Nov 2026) plus finalists many Americans owned",
+  "hero_toy": "Care Bears",
+  "thumbnail_text": "Hall of Fame Toys",
+  "thumbnail_badge": "2026",
+  "last_badge": "Inducted 2026",
+  "hook": {
+    "text": "Toy Hall of Fame 2026!",
+    "voice_script": "Toy Hall of Fame news: you owned these!"
+  },
+  "toys": [
+    {
+      "name": "Mouse Trap",
+      "year": "1963",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Marvin Glass",
+      "voice_script": "Mouse Trap came out in America in 1963. That crazy contraption never worked twice.",
+      "search_query": "Mouse Trap board game",
+      "fun_fact": "A 2026 Toy Hall of Fame finalist.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Caught_mouse_in_mouse_trap.jpg/1280px-Caught_mouse_in_mouse_trap.jpg",
+      "image_license": "Public domain",
+      "image_author": "Sarang",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Caught_mouse_in_mouse_trap.jpg"
+    },
+    {
+      "name": "Yahtzee",
+      "year": "1956",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Edwin Lowe",
+      "voice_script": "Yahtzee rolled onto American tables in 1956. Family nights were never the same again.",
+      "search_query": "Yahtzee",
+      "fun_fact": "A 2026 Toy Hall of Fame finalist.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Original_Yahtzee_game_set_-_1980s_UK_release.jpg/1280px-Original_Yahtzee_game_set_-_1980s_UK_release.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Nema Evin",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Original_Yahtzee_game_set_-_1980s_UK_release.jpg"
+    },
+    {
+      "name": "Bop It",
+      "year": "1996",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Dan Klitsner",
+      "voice_script": "Bop It was made in America in 1996. Twist it, pull it, bop it!",
+      "search_query": "Bop It Hasbro",
+      "fun_fact": "A 2026 Toy Hall of Fame finalist.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Bop_it_Extreme.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "ChessAndCookies (talk) (Uploads)",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Bop_it_Extreme.jpg"
+    },
+    {
+      "name": "Tickle Me Elmo",
+      "year": "1996",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "",
+      "voice_script": "Tickle Me Elmo giggled in America in 1996. Parents fought in stores to find one.",
+      "search_query": "Tickle Me Elmo",
+      "fun_fact": "A 2026 Toy Hall of Fame finalist.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/A_Walk_in_Manhattan%2C_New_York_%283757367099%29.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "Jazz Guy from New Jersey, United States",
+      "image_page": "https://commons.wikimedia.org/wiki/File:A_Walk_in_Manhattan,_New_York_(3757367099).jpg"
+    },
+    {
+      "name": "Care Bears",
+      "year": "1981",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "American Greetings",
+      "voice_script": "Care Bears began as greeting cards in America in 1981. Now they are Hall of Famers.",
+      "search_query": "Care Bears",
+      "fun_fact": "Inducted into the National Toy Hall of Fame in 2026.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Care_Bears_line_up.jpg/1280px-Care_Bears_line_up.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "John Trainor",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Care_Bears_line_up.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which did you own? 🧸",
+    "voice_script": "Which one of these five did you own as a kid? Tell us!"
+  },
+  "caption": "Care Bears just made the Toy Hall of Fame! Which of these was in your toy box?",
+  "hashtags": [
+    "#toyhalloffame",
+    "#carebears",
+    "#nostalgia",
+    "#90skids",
+    "#classictoys"
+  ],
+  "pinned_comment": "Which toy should be inducted next year?",
+  "learned": "Based on the Nov 2026 Toy Hall of Fame class and finalists news."
+}

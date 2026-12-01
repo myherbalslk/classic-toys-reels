@@ -1,0 +1,99 @@
+{
+  "title": "Board Games From Your Family Closet",
+  "theme": "family board games",
+  "why_viral": "Everyone owned a board game closet",
+  "hero_toy": "Twister",
+  "thumbnail_text": "Closet Board Games",
+  "thumbnail_badge": "",
+  "last_badge": "Banned Ad",
+  "hook": {
+    "text": "The closet games. Which one?",
+    "voice_script": "Open the closet. Which board game comes out?"
+  },
+  "toys": [
+    {
+      "name": "Candy Land",
+      "year": "1949",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Eleanor Abbott",
+      "voice_script": "Candy Land was created in America in 1949. No reading needed, just colors.",
+      "search_query": "Candy Land board game",
+      "fun_fact": "Created by a teacher recovering from polio.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Rosa_%27WEkrosopela%27_Candy_Land_-_Descanso_Gardens_-_La_Ca%C3%B1ada_Flintridge%2C_CA_-_DSC00558.jpg/1280px-Rosa_%27WEkrosopela%27_Candy_Land_-_Descanso_Gardens_-_La_Ca%C3%B1ada_Flintridge%2C_CA_-_DSC00558.jpg",
+      "image_license": "CC0",
+      "image_author": "Daderot",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Rosa_%27WEkrosopela%27_Candy_Land_-_Descanso_Gardens_-_La_Ca%C3%B1ada_Flintridge,_CA_-_DSC00558.jpg"
+    },
+    {
+      "name": "Clue",
+      "year": "1949",
+      "country_id": "gb",
+      "country": "United Kingdom",
+      "inventor": "Anthony Pratt",
+      "voice_script": "Clue began in England in 1949. Colonel Mustard, in the library, with the rope!",
+      "search_query": "Clue board game",
+      "fun_fact": "It is called Cluedo in the UK.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Hry_a_hlavolamy_2009_-_Cluedo_0173u.jpg/1280px-Hry_a_hlavolamy_2009_-_Cluedo_0173u.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Matěj \"Dědek\" Baťha",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hry_a_hlavolamy_2009_-_Cluedo_0173u.jpg"
+    },
+    {
+      "name": "Operation",
+      "year": "1965",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "John Spinello",
+      "voice_script": "Operation buzzed in America in 1965. Do not touch the sides!",
+      "search_query": "Operation board game",
+      "fun_fact": "Invented by a university student, John Spinello.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Mobile_Suit_Gundam_Battle_Operation_board_booth_20191229a.jpg/1280px-Mobile_Suit_Gundam_Battle_Operation_board_booth_20191229a.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Solomon203",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mobile_Suit_Gundam_Battle_Operation_board_booth_20191229a.jpg"
+    },
+    {
+      "name": "Connect Four",
+      "year": "1974",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Howard Wexler",
+      "voice_script": "Connect Four dropped into America in 1974. Four in a row wins.",
+      "search_query": "Connect Four",
+      "fun_fact": "Made by Milton Bradley.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Connect_Four.jpg/1280px-Connect_Four.jpg",
+      "image_license": "CC BY 3.0",
+      "image_author": "Popperipopp",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Connect_Four.jpg"
+    },
+    {
+      "name": "Twister",
+      "year": "1966",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Charles Foley",
+      "voice_script": "Twister tied families in knots in America in 1966. Right hand, green!",
+      "search_query": "Twister game",
+      "fun_fact": "An early TV ad was criticized as too risque.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Twister_game_ph.jpg/1280px-Twister_game_ph.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Mike384",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Twister_game_ph.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which game was yours? 🎲",
+    "voice_script": "Which of these games did your family play the most?"
+  },
+  "caption": "Who always cheated at board games in your house?",
+  "hashtags": [
+    "#boardgames",
+    "#familygamenight",
+    "#vintagegames",
+    "#nostalgia",
+    "#classictoys"
+  ],
+  "pinned_comment": "Which board game started the most fights?",
+  "learned": "Board games spark family memories and comments."
+}

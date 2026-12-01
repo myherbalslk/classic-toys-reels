@@ -1,0 +1,99 @@
+{
+  "title": "Boys' Toys From the 60s, 70s and 80s",
+  "theme": "action and cars",
+  "why_viral": "Strong Gen X nostalgia and comments",
+  "hero_toy": "Hot Wheels",
+  "thumbnail_text": "Toy Box Heroes",
+  "thumbnail_badge": "",
+  "last_badge": "Fast Cars",
+  "hook": {
+    "text": "Remember these toy box heroes?",
+    "voice_script": "Dump out your old toy box. Remember these?"
+  },
+  "toys": [
+    {
+      "name": "Matchbox Cars",
+      "year": "1953",
+      "country_id": "gb",
+      "country": "United Kingdom",
+      "inventor": "Lesney Products",
+      "voice_script": "Matchbox cars were first made in England in 1953. Small enough for a pocket.",
+      "search_query": "Matchbox car",
+      "fun_fact": "They were sized to fit a matchbox.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Matchbox_Cars_Boss_Mustang_1972.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "Jeff",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Matchbox_Cars_Boss_Mustang_1972.jpg"
+    },
+    {
+      "name": "G.I. Joe",
+      "year": "1964",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Hasbro",
+      "voice_script": "G.I. Joe from Hasbro arrived in America in 1964. The first action figure.",
+      "search_query": "G.I. Joe 1964 action figure",
+      "fun_fact": "The term action figure was coined for him.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/SDCC_2012_-_G.I._Joe_%287573042388%29.jpg/1280px-SDCC_2012_-_G.I._Joe_%287573042388%29.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "Pat Loika",
+      "image_page": "https://commons.wikimedia.org/wiki/File:SDCC_2012_-_G.I._Joe_(7573042388).jpg"
+    },
+    {
+      "name": "Evel Knievel Stunt Cycle",
+      "year": "1973",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Ideal",
+      "voice_script": "The Evel Knievel Stunt Cycle jumped in America in 1973. Wind it and launch!",
+      "search_query": "Evel Knievel Stunt Cycle toy",
+      "fun_fact": "Based on the famous daredevil.",
+      "image_url": "https://live.staticflickr.com/65535/53963147280_b1188d1ef2_b.jpg",
+      "image_license": "Public domain 1.0",
+      "image_author": "sikarklub",
+      "image_page": "https://www.flickr.com/photos/57350999@N08/53963147280"
+    },
+    {
+      "name": "Star Wars Action Figures",
+      "year": "1978",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Kenner",
+      "voice_script": "Kenner Star Wars figures hit American stores in 1978. Tiny Luke, huge memories.",
+      "search_query": "Kenner Star Wars action figures",
+      "fun_fact": "Kenner sold millions in the first year.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Jawa_Star_Wars_Kenner_action_figures_Original_collection.jpg",
+      "image_license": "CC0 1.0",
+      "image_author": "MaugerFundin",
+      "image_page": "https://commons.wikimedia.org/w/index.php?curid=156599762"
+    },
+    {
+      "name": "Hot Wheels",
+      "year": "1968",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Elliot Handler",
+      "voice_script": "Hot Wheels roared out in California, America, in 1968. Orange track everywhere!",
+      "search_query": "Hot Wheels",
+      "fun_fact": "The first sixteen cars were released in 1968.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Hot_Wheels_display_at_Safeway.jpg/1280px-Hot_Wheels_display_at_Safeway.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Ser Amantio di Nicolao",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hot_Wheels_display_at_Safeway.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Which was your favorite? 🚗",
+    "voice_script": "Which toy did you play with the most? Tell us below!"
+  },
+  "caption": "Whose toy box looked like this?",
+  "hashtags": [
+    "#hotwheels",
+    "#starwars",
+    "#genx",
+    "#vintagetoys",
+    "#classictoys"
+  ],
+  "pinned_comment": "What was your best toy car or figure?",
+  "learned": "Gen X boys' toys drive comments; no data yet."
+}

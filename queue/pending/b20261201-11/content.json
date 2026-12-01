@@ -1,0 +1,99 @@
+{
+  "title": "90s Crazes That Took Over the Playground",
+  "theme": "90s playground crazes",
+  "why_viral": "Millennial nostalgia with high share rate",
+  "hero_toy": "Tamagotchi",
+  "thumbnail_text": "90s Playground Crazes",
+  "thumbnail_badge": "",
+  "last_badge": "Feed Me",
+  "hook": {
+    "text": "Everyone had one in the 90s",
+    "voice_script": "Everyone on the playground had one of these."
+  },
+  "toys": [
+    {
+      "name": "Game Boy",
+      "year": "1989",
+      "country_id": "jp",
+      "country": "Japan",
+      "inventor": "Gunpei Yokoi",
+      "voice_script": "The Game Boy came from Japan in 1989. Gray screen, green glow, endless Tetris.",
+      "search_query": "Game Boy original",
+      "fun_fact": "Tetris came bundled with it in the US.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Game-Boy-Original.jpg/1280px-Game-Boy-Original.jpg",
+      "image_license": "Public domain",
+      "image_author": "Evan-Amos",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Game-Boy-Original.jpg"
+    },
+    {
+      "name": "Beanie Babies",
+      "year": "1993",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Ty Warner",
+      "voice_script": "Beanie Babies launched in America in 1993. Families collected them like treasure.",
+      "search_query": "Beanie Babies",
+      "fun_fact": "Ty Warner founded Ty Inc.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Mom%27s_Beanies_%289120344523%29.jpg/1280px-Mom%27s_Beanies_%289120344523%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mom%27s_Beanies_(9120344523).jpg"
+    },
+    {
+      "name": "Pokémon Cards",
+      "year": "1996",
+      "country_id": "jp",
+      "country": "Japan",
+      "inventor": "Nintendo",
+      "voice_script": "Pokémon cards began in Japan in 1996. Gotta trade them all!",
+      "search_query": "Pokémon Trading Card Game",
+      "fun_fact": "Inducted into the Toy Hall of Fame in 2026.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Pyrkon_2022_Pokemon_Trading_Card_Game.jpg/1280px-Pyrkon_2022_Pokemon_Trading_Card_Game.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Klapi",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Pyrkon_2022_Pokemon_Trading_Card_Game.jpg"
+    },
+    {
+      "name": "Furby",
+      "year": "1998",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Dave Hampton",
+      "voice_script": "Furby was made in America in 1998. It talked, learned, and never slept.",
+      "search_query": "Furby 1998",
+      "fun_fact": "Co-created by Dave Hampton and Caleb Chung.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Furby_kyrkoruin.jpg/1280px-Furby_kyrkoruin.jpg",
+      "image_license": "Public domain",
+      "image_author": "Zejo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Furby_kyrkoruin.jpg"
+    },
+    {
+      "name": "Tamagotchi",
+      "year": "1996",
+      "country_id": "jp",
+      "country": "Japan",
+      "inventor": "Aki Maita",
+      "voice_script": "Tamagotchi beeped in Japan in 1996. Feed it, or it would not survive.",
+      "search_query": "Tamagotchi",
+      "fun_fact": "Millions were sold in the first years.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Tamagotchi_Friends.png/1280px-Tamagotchi_Friends.png",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "Cpd1009",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Tamagotchi_Friends.png"
+    }
+  ],
+  "outro": {
+    "text": "Which one did you have? 🥚",
+    "voice_script": "Which of these was your favorite craze? Tell us below!"
+  },
+  "caption": "Which craze did you beg your parents for?",
+  "hashtags": [
+    "#90s",
+    "#tamagotchi",
+    "#pokemon",
+    "#millennials",
+    "#classictoys"
+  ],
+  "pinned_comment": "Did your Tamagotchi survive?",
+  "learned": "Pokémon cards are in the news from the 2026 Hall of Fame."
+}

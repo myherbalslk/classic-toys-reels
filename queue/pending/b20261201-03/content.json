@@ -1,0 +1,99 @@
+{
+  "title": "Cold Day Toys: Snow Days You Remember",
+  "theme": "snow day toys",
+  "why_viral": "Winter season relatable memories",
+  "hero_toy": "Etch A Sketch",
+  "thumbnail_text": "Snow Day Toys",
+  "thumbnail_badge": "",
+  "last_badge": "Shake To Erase",
+  "hook": {
+    "text": "Snow day. What did you play?",
+    "voice_script": "School is closed. Which of these toys came out?"
+  },
+  "toys": [
+    {
+      "name": "Flexible Flyer",
+      "year": "1889",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Samuel Leeds Allen",
+      "voice_script": "The Flexible Flyer sled was invented in America in 1889. Hold on tight!",
+      "search_query": "Flexible Flyer sled",
+      "fun_fact": "Its runners could steer.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Flexible_Flyers_in_Snow.jpg/1280px-Flexible_Flyers_in_Snow.jpg",
+      "image_license": "CC BY 2.0",
+      "image_author": "Kevin Jarrett from Northfield, NJ, USA",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Flexible_Flyers_in_Snow.jpg"
+    },
+    {
+      "name": "Snow Globe",
+      "year": "1900",
+      "country_id": "at",
+      "country": "Austria",
+      "inventor": "Erwin Perzy",
+      "voice_script": "The snow globe was made in Vienna, Austria, in 1900. Shake it for snow.",
+      "search_query": "Snow globe",
+      "fun_fact": "It began as an experiment with a light bulb.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Snow_Globe.jpeg/1280px-Snow_Globe.jpeg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "Alzinous",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Snow_Globe.jpeg"
+    },
+    {
+      "name": "Slinky",
+      "year": "1945",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Richard James",
+      "voice_script": "Slinky walked down stairs in America in 1945. Everyone remembers that sound.",
+      "search_query": "Slinky spring toy",
+      "fun_fact": "It was invented by accident by a naval engineer.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/We_Made_It_-_Thinktank_Birmingham_Science_Museum_-_Slinky_-_box_%288613923517%29.jpg/1280px-We_Made_It_-_Thinktank_Birmingham_Science_Museum_-_Slinky_-_box_%288613923517%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "ell brown",
+      "image_page": "https://commons.wikimedia.org/wiki/File:We_Made_It_-_Thinktank_Birmingham_Science_Museum_-_Slinky_-_box_(8613923517).jpg"
+    },
+    {
+      "name": "View-Master",
+      "year": "1939",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "William Gruber",
+      "voice_script": "View-Master clicked in Oregon, America, in 1939. Tiny 3D worlds in your hands.",
+      "search_query": "View-Master",
+      "fun_fact": "Made in Portland, Oregon.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/View_Master_-_Model_G_Red.jpg/1280px-View_Master_-_Model_G_Red.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "L'Ospite Inatteso",
+      "image_page": "https://commons.wikimedia.org/wiki/File:View_Master_-_Model_G_Red.jpg"
+    },
+    {
+      "name": "Etch A Sketch",
+      "year": "1960",
+      "country_id": "fr",
+      "country": "France",
+      "inventor": "André Cassagnes",
+      "voice_script": "Etch A Sketch was invented in France in 1960. Shake it and start again.",
+      "search_query": "Etch A Sketch",
+      "fun_fact": "It was invented in France but made famous in the USA.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/EtchASketch10-23-2004.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_author": "unknown",
+      "image_page": "https://commons.wikimedia.org/wiki/File:EtchASketch10-23-2004.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Your snow day toy? ❄️",
+    "voice_script": "Which one did you grab on a snow day? Tell us!"
+  },
+  "caption": "Snow day, hot cocoa, and one of these toys. Which was yours?",
+  "hashtags": [
+    "#snowday",
+    "#winternostalgia",
+    "#vintagetoys",
+    "#childhoodmemories",
+    "#classictoys"
+  ],
+  "pinned_comment": "Best snow day memory from your childhood?",
+  "learned": "Seasonal winter relatability for early December."
+}

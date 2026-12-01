@@ -1,0 +1,99 @@
+{
+  "title": "80s Christmas Wishlist: Did You Get These?",
+  "theme": "80s Christmas wishlist",
+  "why_viral": "Early December gift-season nostalgia for 80s kids",
+  "hero_toy": "Cabbage Patch Kids",
+  "thumbnail_text": "80s Christmas Wishlist",
+  "thumbnail_badge": "",
+  "last_badge": "Store Riots",
+  "hook": {
+    "text": "Your 1980s Christmas wishlist",
+    "voice_script": "Did Santa bring you these 1980s Christmas hits?"
+  },
+  "toys": [
+    {
+      "name": "Speak & Spell",
+      "year": "1978",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Texas Instruments",
+      "voice_script": "Speak and Spell talked in America in 1978. Its robot voice still echoes today.",
+      "search_query": "Speak & Spell",
+      "fun_fact": "It appeared in the movie E.T.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Speak_%26_Spell_%28original_style%29.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_author": "FozzTexx",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Speak_%26_Spell_(original_style).jpg"
+    },
+    {
+      "name": "Simon",
+      "year": "1978",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Ralph Baer",
+      "voice_script": "Simon lit up in America in 1978. Watch the colors and repeat them!",
+      "search_query": "Simon electronic game",
+      "fun_fact": "Co-created by video game pioneer Ralph Baer.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Simon_Electronic_Game.jpg/1280px-Simon_Electronic_Game.jpg",
+      "image_license": "CC0",
+      "image_author": "Shritwod",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Simon_Electronic_Game.jpg"
+    },
+    {
+      "name": "He-Man",
+      "year": "1982",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Mattel",
+      "voice_script": "He-Man figures came from Mattel in America in 1982. We had the power!",
+      "search_query": "He-Man Masters of the Universe figure",
+      "fun_fact": "Part of Masters of the Universe.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Skeletor_and_He-Man.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "5of7",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Skeletor_and_He-Man.jpg"
+    },
+    {
+      "name": "Teddy Ruxpin",
+      "year": "1985",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Don Kingsborough",
+      "voice_script": "Teddy Ruxpin told stories in America in 1985. His eyes and mouth moved!",
+      "search_query": "Teddy Ruxpin",
+      "fun_fact": "He played stories from cassette tapes.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Teddy_Ruxpin_Mechanical_Animal_-_DPLA_-_25ec4b9fcc42f658529b1b4072586a84_%28page_14%29.jpg/1280px-Teddy_Ruxpin_Mechanical_Animal_-_DPLA_-_25ec4b9fcc42f658529b1b4072586a84_%28page_14%29.jpg",
+      "image_license": "Public domain",
+      "image_author": "Worlds of Wonder; Forsse, Earl Kenneth",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Teddy_Ruxpin_Mechanical_Animal_-_DPLA_-_25ec4b9fcc42f658529b1b4072586a84_(page_14).jpg"
+    },
+    {
+      "name": "Cabbage Patch Kids",
+      "year": "1983",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Xavier Roberts",
+      "voice_script": "Cabbage Patch Kids sold out across America in 1983. Shoppers lined up all night.",
+      "search_query": "Cabbage Patch Kids",
+      "fun_fact": "Each doll came with a birth certificate and adoption papers.",
+      "image_url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbG9jMjAyMDczNjY2NC1pbWFnZS5qcGc.jpg",
+      "image_license": "CC0 1.0",
+      "image_author": "libraryofcongress",
+      "image_page": "https://www.rawpixel.com/image/6298098/cabbage-patch-kids-dolls"
+    }
+  ],
+  "outro": {
+    "text": "Which one did you get? 🎄",
+    "voice_script": "Which of these did you find under the tree? Tell us below."
+  },
+  "caption": "Which 80s gift was the one you begged for all year?",
+  "hashtags": [
+    "#80skids",
+    "#christmasnostalgia",
+    "#80stoys",
+    "#throwback",
+    "#classictoys"
+  ],
+  "pinned_comment": "What was the ONE gift you remember getting in the 80s?",
+  "learned": "No data yet; Christmas season nostalgia performs strongly in the USA."
+}

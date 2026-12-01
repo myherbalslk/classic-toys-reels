@@ -1,0 +1,99 @@
+{
+  "title": "Family Game Night: 5 Games That Made Noise",
+  "theme": "family game night",
+  "why_viral": "Shared household memories",
+  "hero_toy": "Uno",
+  "thumbnail_text": "Game Night",
+  "thumbnail_badge": "",
+  "last_badge": "Draw Four!",
+  "hook": {
+    "text": "Game night. Who always won?",
+    "voice_script": "Game night! Who always won in your house?"
+  },
+  "toys": [
+    {
+      "name": "Boggle",
+      "year": "1972",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Allan Turoff",
+      "voice_script": "Boggle started in America in 1972. Shake the cubes and find words!",
+      "search_query": "Boggle game",
+      "fun_fact": "A three-minute timer.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Boggle_03_%28416863224%29.jpg/1280px-Boggle_03_%28416863224%29.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_author": "Christopher Angell from Annapolis, MD",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Boggle_03_(416863224).jpg"
+    },
+    {
+      "name": "Trivial Pursuit",
+      "year": "1979",
+      "country_id": "ca",
+      "country": "Canada",
+      "inventor": "Chris Haney",
+      "voice_script": "Trivial Pursuit was invented in Canada in 1979. Pie wedges and big arguments.",
+      "search_query": "Trivial Pursuit",
+      "fun_fact": "A 2025 Hall of Fame inductee.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Trivial_pursuit_classic_edition_cover.jpg",
+      "image_license": "Public domain",
+      "image_author": "Unknown",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Trivial_pursuit_classic_edition_cover.jpg"
+    },
+    {
+      "name": "Guess Who?",
+      "year": "1979",
+      "country_id": "gb",
+      "country": "United Kingdom",
+      "inventor": "Ora Coster",
+      "voice_script": "Guess Who was invented in England in 1979. Does your person have glasses?",
+      "search_query": "Guess Who? board game",
+      "fun_fact": "Invented by Ora and Theo Coster.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Star_baby_by_the_guess_who_US_single_side-A_%28pressing_A%29.png",
+      "image_license": "Public domain",
+      "image_author": "RCA Victor",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Star_baby_by_the_guess_who_US_single_side-A_(pressing_A).png"
+    },
+    {
+      "name": "Pictionary",
+      "year": "1985",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Rob Angel",
+      "voice_script": "Pictionary was created in Seattle, America, in 1985. Draw it, no talking!",
+      "search_query": "Pictionary",
+      "fun_fact": "Created by Rob Angel.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Pictionary_Party.jpg",
+      "image_license": "Public domain",
+      "image_author": "User François Haffner on fr.wikipedia",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Pictionary_Party.jpg"
+    },
+    {
+      "name": "Uno",
+      "year": "1971",
+      "country_id": "us",
+      "country": "USA",
+      "inventor": "Merle Robbins",
+      "voice_script": "Uno was invented in Ohio, America, in 1971. Never forget to say Uno!",
+      "search_query": "Uno card game",
+      "fun_fact": "Invented by a barber, Merle Robbins.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/UNO_Attack_card_launcher.jpg/1280px-UNO_Attack_card_launcher.jpg",
+      "image_license": "CC0",
+      "image_author": "Itswikisam",
+      "image_page": "https://commons.wikimedia.org/wiki/File:UNO_Attack_card_launcher.jpg"
+    }
+  ],
+  "outro": {
+    "text": "Your family game? 🃏",
+    "voice_script": "Which game did your family play the most? Tell us!"
+  },
+  "caption": "Who still holds a grudge about a Draw Four?",
+  "hashtags": [
+    "#gamenight",
+    "#uno",
+    "#familytime",
+    "#boardgames",
+    "#classictoys"
+  ],
+  "pinned_comment": "Which game ended friendships in your family?",
+  "learned": "Family-game comment bait."
+}
